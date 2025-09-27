@@ -1,0 +1,17 @@
+import library
+
+lib = library.Library()
+b1 = library.book.Book("Book1","Author1","ISBN1",2)
+b2 = library.book.Book("Book2","Author2","ISBN2",1)
+m1 = library.member.Member("Member1",101)
+m2 = library.member.Member("Member2",102)
+lib.add_book(b1)
+lib.add_book(b2)
+lib.register_member(m1)
+lib.register_member(m2)
+lib.lend_book(m1,b1)
+lib.lend_book(m2,b1)
+lib.receive_book(m1,b1)
+lib.lend_book(m2,b1)
+lib.remove_book(b2)
+lib.deregister_member(m1)
